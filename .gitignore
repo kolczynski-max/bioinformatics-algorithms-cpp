@@ -1,0 +1,32 @@
+# Compiled binaries
+*_main
+*_test
+*_bench
+*.o
+*.out
+*.a
+*.so
+*.dylib
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE / Editor
+.vs/
+.vscode/
+*.suo
+*.ipch
+*.db
+*.vsidx
+*.lock
+*.swp
+*.swo
+
+# Large data files
+*.fasta
+random100M.text
+
+# Build artifacts
+build/
